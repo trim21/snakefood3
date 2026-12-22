@@ -26,7 +26,7 @@ pull_request_rules:
       - not:
           and:
             - "head*=renovate/lockfile-maintenance-*"
-            - "created-at<24h ago"
+            - "created-at>24h ago"
       - check-success=test-checks
       - check-success=pre-commit
       - check-success=dist-files
